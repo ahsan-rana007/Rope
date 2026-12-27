@@ -1,5 +1,7 @@
 # Rope
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Rope/)**
+
 A hyper-casual idle/management game built in Unity. Place and merge keys on racks, run the pumps and grow your earnings as money flows in.
 
 ## Gameplay / Features
